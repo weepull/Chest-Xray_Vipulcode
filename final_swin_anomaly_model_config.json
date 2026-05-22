@@ -1,0 +1,18 @@
+{
+  "dataset_path": "./data/train/normal",
+  "img_size": 224,
+  "batch_size": 8,
+  "num_epochs": 12,
+  "learning_rate": 0.001,
+  "learning_rate_encoder": 0.0001,
+  "weight_decay": 0.05,
+  "num_workers": 0,
+  "save_path": "./Model/final_swin_anomaly_model.pth",
+  "use_amp": false,
+  "prefetch_factor": 2,
+  "persistent_workers": true,
+  "gradient_accumulation_steps": 8,
+  "use_pretrained": true,
+  "phase1_epochs": 7,
+  "phase2_epochs": 5
+}
